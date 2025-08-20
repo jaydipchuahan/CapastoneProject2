@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: black;
+    border: 1px solid rgba(255, 255, 255, 0.192);
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.navbar .Name {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+#home {
+    background-image: url(https://www.pixelstalk.net/wp-content/uploads/2016/05/Laptop-black-high-quality-resolution-wallpaper.jpg);
+    height: 75vh;
+    color: white;
+    padding: 2rem 5rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+#home .main-text {
+    max-width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#home .main-text h1 {
+    font-size: 50px;
+}
+
+#home .main-text p {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#home .main-text a {
+    width: 160px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+    border-radius: 20px;
+    padding: 10px 30px;
+}
+
+#home .main-image img {
+    width: 400px;
+    border-radius: 50%;
+    border: 5px solid;
+    height: 400px;
+}
+
+#Hobbies {
+    padding: 3rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+    color: white;
+    gap: 30px;
+    border: 1px solid wheat;
+
+}
+
+.box-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    align-items: center;
+
+}
+
+#Hobbies .box-hobbies {
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    flex-direction: column;
+    gap: 30px;
+    border: 1px solid;
+}
+
+#Hobbies .box-hobbies img {
+    width: 150px;
+    height: 150px;
+    border: 2px solid white;
+}
+
+#Projects {
+    padding: 3rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: black;
+    color: white;
+    border: 1px solid wheat;
+
+}
+
+#Projects h2 {
+    font-size: 4rem;
+}
+
+#Projects .project-box {
+    display: flex;
+    width: 800px;
+    align-items: center;
+    border: 1px solid white;
+    gap: 20px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+#Projects .project-box img {
+    width: 300px;
+    border: 2px solid white;
+    height: 200px;
+}
+
+#Projects .project-box .details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#Projects .project-box .details a {
+    background-color: red;
+    width: 150px;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+#Education {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    border: 1px solid wheat;
+
+}
+#Education h2{
+    font-size: 40px;
+}
+#Education .box {
+    border: 1px solid;
+    border-radius: 20px 0 0 20px;
+    padding: 1rem;
+}
+
+#Education .box-conatiner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+#Contact{
+    padding: 3rem;
+    background-color: black;
+    color: white;
+    display: flex;
+    gap: 50px;
+    border: 1px solid wheat;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#Contact .box-conatiner{
+    display: flex;
+    justify-content: end;
+    align-items: center; 
+}
+#Contact .box-container .box{
+   padding: 2rem;
+    border: 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+#Contact .box-container .box i{
+font-size: 40px;
+}
